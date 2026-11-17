@@ -21,6 +21,7 @@
 
   example-package = pkgs.callPackage ./pkgs/example-package { };
   chinese-fonts = pkgs.callPackage ./pkgs/chinese-fonts { };
+  claude-cage = pkgs.callPackage ./pkgs/claude-cage { };
   # some-qt5-package = pkgs.libsForQt5.callPackage ./pkgs/some-qt5-package { };
   # ...
 }
